@@ -1,0 +1,9 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+repositories { mavenCentral() }
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+dependencies { implementation 'org.openjfx:javafx-controls:21.0.3' }
+javafx { version = '21.0.3'; modules = ['javafx.controls'] }
+application { mainClass = 'bilijar.App' }
